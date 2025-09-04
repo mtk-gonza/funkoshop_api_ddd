@@ -1,0 +1,29 @@
+{
+  "name": "funkoshop_api_ddd",
+  "version": "2.0.0",
+  "description": "API REST for FunkoShop",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env app/main.js",
+    "dev": "node --env-file=.env --watch app/main.js"
+  },
+  "keywords": [],
+  "author": "Gonzalo Gonzalez",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-jwt": "^8.5.1",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "mysql2": "^3.14.3",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7",
+    "zod": "^4.0.17"
+  },
+  "devDependencies": {
+    "sequelize-cli": "^6.6.3"
+  }
+}
